@@ -1,0 +1,248 @@
+.sidebar {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+}
+
+/* --- ГРУППЫ ФИЛЬТРОВ --- */
+.filter-group {
+  border-bottom: 1px solid #f0f0f0;
+  padding: 15px 0;
+}
+
+.filter-group:first-child {
+  padding-top: 0;
+}
+
+.filter-group__title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+
+.filter-group__arrow {
+  font-size: 10px;
+  color: #999;
+  font-style: normal;
+}
+
+/* --- ПОЛЗУНОК ЦЕНЫ --- */
+.price-inputs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.form-group {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  background: #f5f5f7;
+  border-radius: 4px;
+  padding: 5px 10px;
+}
+
+.form-group label {
+  font-size: 14px;
+  color: #666;
+  margin-right: 5px;
+}
+
+.form-group input {
+  width: 100%;
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.slider-container {
+  padding: 10px 0 20px;
+}
+
+.price-slider-track {
+  height: 4px;
+  background: #e0e0e0;
+  position: relative;
+  border-radius: 2px;
+}
+
+.price-slider-range {
+  position: absolute;
+  height: 100%;
+  background: var(--brand-orange);
+  border-radius: 2px;
+}
+
+.slider-thumb {
+  width: 16px;
+  height: 16px;
+  background: var(--brand-orange);
+  border: 3px solid white;
+  border-radius: 50%;
+  position: absolute;
+  top: -6px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.3);
+  cursor: pointer;
+}
+.left-thumb { left: 0; }
+.right-thumb { right: 0; }
+
+.apply-btn {
+  width: 100%;
+  background-color: var(--brand-orange);
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.apply-btn:hover { background-color: var(--brand-orange-hover); }
+
+/* --- ЧЕКБОКСЫ --- */
+.filter-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.checkbox-container {
+  display: flex;
+  align-items: center;
+  position: relative;
+  cursor: pointer;
+  font-size: 14px;
+  user-select: none;
+}
+
+/* Прячем стандартный чекбокс */
+.checkbox-container input {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+  height: 0;
+  width: 0;
+}
+
+/* Рисуем свой квадратик */
+.checkmark {
+  height: 18px;
+  width: 18px;
+  background-color: white;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  margin-right: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.checkbox-container:hover input ~ .checkmark {
+  border-color: var(--brand-orange);
+}
+
+.checkbox-container input:checked ~ .checkmark {
+  background-color: var(--brand-orange);
+  border-color: var(--brand-orange);
+}
+
+/* Рисуем галочку внутри квадратика, когда checked */
+.checkmark:after {
+  content: "";
+  display: none;
+  width: 4px;
+  height: 8px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+  margin-bottom: 2px;
+}
+
+.checkbox-container input:checked ~ .checkmark:after {
+  display: block;
+}
+
+.filter-icon {
+  width: 20px;
+  height: 20px;
+  margin-right: 8px;
+}
+
+.filter-count {
+  margin-left: auto;
+  color: #999;
+  font-size: 12px;
+}
+
+/* --- ПОИСК В ФИЛЬТРАХ --- */
+.filter-search-input {
+  width: 100%;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 8px 12px;
+  margin-bottom: 10px;
+  font-family: inherit;
+}
+
+.alphabet-link, .show-more-link {
+  color: #6a4dff;
+  font-size: 13px;
+  margin-bottom: 15px;
+  cursor: pointer;
+  display: inline-block;
+}
+.show-more-link {
+  margin-top: 15px;
+  margin-bottom: 0;
+  border-bottom: 1px dashed #6a4dff;
+}
+
+/* --- ФУТЕР ФИЛЬТРОВ --- */
+.filter-footer {
+  display: flex;
+  align-items: center; 
+  background-color: #f4f5f7; 
+  padding: 15px 80px 15px 15px; 
+  border-radius: 8px;
+  margin-top: 20px;
+  min-height: 70px; 
+  
+  /* Добавляем лису фоном */
+  background-image: url('https://www.foxtrot.com.ua/dist/new/img/filter-footer.png');
+  background-repeat: no-repeat;
+  background-position: right bottom; 
+  background-size: 60px auto;
+}
+
+.filter-footer-text {
+  display: flex;
+  flex-direction: column;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.suggest-link {
+  color: #6a4dff;
+  font-weight: bold;
+  text-decoration: underline dashed;
+  text-underline-offset: 3px;
+}
+
+.suggest-link:hover {
+  text-decoration: none;
+}
+
+.fox-mascot {
+  width: 40px;
+  height: auto;
+}

@@ -1,0 +1,325 @@
+/* Промо баннер */
+.header-promo-banner {
+  width: 100%;
+  height: 45px;
+  overflow: hidden;
+}
+
+.header-promo-banner a {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.promo-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+/* Основная панель */
+.header-main {
+  background-color: var(--brand-orange);
+  color: white;
+  height: 36px;
+  display: flex;
+  align-items: center;
+}
+
+.header-main-inner {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header-main-left, .header-main-right {
+  display: flex;
+  align-items: center;
+}
+
+.header-main-left {
+  gap: 35px; /*отступ от логотипа до города*/
+}
+
+.header-main-right {
+  gap: 25px; /* отступ от меню навигации до выбора языка/входа */
+}
+
+.nav-highlight {
+  background-color: #d33c10;
+  padding: 5px 12px 3px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.nav-highlight:hover {
+  text-decoration: none !important;
+  background-color: #b5320c;
+}
+
+.lang-active {
+  background-color: rgba(255, 255, 255, 0.2);
+  padding: 3px 6px 1px;
+  border-radius: 4px;
+}
+
+.logo-group {
+  display: flex;
+  align-items: center;
+  gap: 15px; /* Расстояние между основным лого и euronics */
+}
+
+/*Панель поиска и действий (нижняя строка)*/
+.header-actions {
+  background-color: var(--brand-orange);
+  height: 66px;
+  display: flex;
+  align-items: center;
+}
+
+.header-actions-inner {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.city-selector {
+  display: flex;
+  align-items: center;
+  gap: 5px; /* Расстояние между иконкой булавки, городом и стрелочкой */
+  font-size: 14px;
+  cursor: pointer;
+  color: white;
+}
+
+.icon, .arrow-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.has-dropdown {
+  display: flex;
+  align-items: center;
+  gap: 5px; /* Отступ текста от стрелочки вниз */
+}
+
+.top-nav {
+  display: flex;
+  gap: 20px;
+  font-size: 14px;
+}
+
+.top-nav a:hover {
+  text-decoration: underline;
+}
+
+.nav-highlight {
+  background-color: rgba(0, 0, 0, 0.1);
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.lang-login {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.login-btn {
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px; /* Расстояние между человечком и текстом */
+}
+
+.login-btn:hover {
+  text-decoration: underline dashed;
+}
+
+.header-actions {
+  background-color: var(--brand-orange);
+  padding-bottom: 15px;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+.header-actions-inner {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Стилизация блока языка */
+.header-lang {
+  display: flex;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.lang-inactive {
+  opacity: 0.6;
+  cursor: pointer;
+}
+
+.lang-inactive:hover {
+  opacity: 1;
+}
+
+.catalog-btn {
+  background-color: rgba(255, 255, 255, 0.4);
+  border: none;
+  padding: 12px 20px;
+  color: white;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+  display: flex; 
+  align-items: center;
+  gap: 10px; /* Отступ между иконкой и текстом */
+}
+
+.catalog-btn:hover {
+  background-color: rgba(255, 255, 255, 0.5);
+}
+
+.search-form {
+  flex-grow: 1;
+  display: flex;
+  height: 40px;
+}
+
+.search-input-wrap {
+  display: flex;
+  flex-grow: 1;
+  background-color: #e78a69;
+  border-radius: 4px 0 0 4px;
+  align-items: center;
+  padding: 0 15px;
+}
+
+.search-icon, .search-speaker {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.search-input {
+  flex-grow: 1;
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 14px;
+  padding: 0 10px;
+  color: white;
+}
+
+.search-input::placeholder {
+  color: white;
+  opacity: 0.9;
+}
+
+.search-btn {
+  background-color: #ffb18b; /* Светло-оранжевый цвет кнопки "Найти" */
+  color: white;
+  border: none;
+  padding: 0 25px;
+  font-weight: bold;
+  font-size: 14px;
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.search-btn:hover {
+  background-color: #ffa375; /* Чуть темнее при наведении */
+}
+
+.user-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  color: white;
+}
+
+.action-icon {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.bonuses {
+  display: flex;
+  flex-direction: column;
+  font-size: 12px;
+}
+
+/* Универсальная желтая плашка (для бонусов и корзины) */
+.yellow-badge, .bonus-amount {
+  background-color: #ffde00;
+  color: #1a1a1a;
+  padding: 3px 6px 3px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: bold;
+  margin-top: 6px; 
+  display: inline-flex;
+  align-items: center; 
+  justify-content: center;
+  line-height: 1;
+}
+
+.cart {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  font-size: 14px;
+}
+
+.bonuses-block, .cart-block {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.bonuses-text, .cart-text {
+  display: flex;
+  flex-direction: column;
+  font-size: 12px;
+  line-height: 1.2;
+}
+
+.bonuses-label, .cart-label {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.bonuses-action, .cart-action {
+  font-weight: bold;
+}
+
+.add-goods-btn {
+  background-color: #ffde00;
+  border: none;
+  padding: 4px 10px;
+  border-radius: 4px;
+  margin-top: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}

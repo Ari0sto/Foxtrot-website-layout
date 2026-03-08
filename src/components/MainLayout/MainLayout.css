@@ -1,0 +1,69 @@
+.main-layout {
+  display: grid;
+  grid-template-columns: 280px 1fr; /* 280px под фильтры, остальное под товары */
+  gap: 30px;
+  padding-bottom: 50px;
+  align-items: start; /* Чтобы сайдбар не растягивался по высоте */
+}
+
+/* Временный стиль для сайдбара */
+.sidebar {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+/* Тулбар над товарами */
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.filter-tag {
+  background: white;
+  border: 1px solid #ddd;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.filter-tag button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  color: #999;
+}
+
+.sort-dropdown select {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background: white;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* сетка */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 колонки */
+  gap: 20px;
+}
+
+/* адаптивность для экранов поменьше */
+@media (max-width: 1200px) {
+  .product-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+@media (max-width: 900px) {
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

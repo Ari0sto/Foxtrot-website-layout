@@ -1,0 +1,106 @@
+.top-main {
+  padding-top: 20px;
+  padding-bottom: 30px;
+  background-color: #f5f5f7;
+}
+
+/* Breadcrumbs */
+.breadcrumbs {
+  display: flex;
+  list-style: none;
+  gap: 10px;
+  font-size: 13px;
+  color: #888;
+  margin-bottom: 25px;
+}
+
+.breadcrumbs li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.breadcrumbs a {
+  color: #888;
+  transition: color 0.2s;
+}
+
+.breadcrumbs a:hover {
+  color: var(--brand-orange);
+  text-decoration: none;
+}
+
+/* Добавляем разделитель "/" после каждого пункта, кроме последнего */
+.breadcrumbs li:not(:last-child)::after {
+  content: "/";
+  color: #ccc;
+}
+
+.current-page {
+  color: #333; /* Последний пункт черного цвета */
+}
+
+/*  ЗАГОЛОВОК  */
+.category-header {
+  display: flex;
+  align-items: baseline; /* Выравниваем текст по нижней линии шрифта */
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.category-title {
+  font-size: 32px;
+  font-weight: bold;
+  color: #1a1a1a;
+  letter-spacing: -0.5px;
+}
+
+.category-count {
+  font-size: 16px;
+  color: #888;
+}
+
+/*  БАННЕР  */
+.category-banner {
+  position: relative; /* Чтобы позиционировать стрелки относительно этого блока */
+  width: 100%;
+  border-radius: 8px; /* Слегка закругляем края */
+  overflow: hidden;
+}
+
+.banner-image {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+/*  СТРЕЛКИ СЛАЙДЕРА  */
+.slider-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%); /* центрирование по вертикали */
+  width: 44px;
+  height: 44px;
+  background-color: white;
+  border: 1px solid #eaeaea;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  z-index: 2;
+  transition: box-shadow 0.2s;
+}
+
+.slider-arrow:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.slider-arrow-left {
+  left: 20px;
+}
+
+.slider-arrow-right {
+  right: 20px;
+}

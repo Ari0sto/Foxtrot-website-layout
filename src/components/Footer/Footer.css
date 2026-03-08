@@ -1,0 +1,357 @@
+.footer {
+  background-color: #0b0a1d;
+  color: white;
+  padding: 50px 0 30px;
+  font-family: 'Foxtrot', 'Roboto', sans-serif;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr 1fr;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+/* --- КОЛОНКА 1: ПРИЛОЖЕНИЕ И РАССЫЛКА --- */
+.promo-col {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.app-promo-card {
+  background-color: #f4ecff; 
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  color: #1a1a1a;
+}
+
+.app-promo-title {
+  color: #8c64d8; 
+  font-weight: bold;
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.app-promo-desc {
+  font-size: 12px;
+  color: #555;
+  margin-bottom: 15px;
+  line-height: 1.4;
+}
+
+.app-block-qr-code {
+  display: block;
+  width: 140px;
+  height: 140px;
+  margin: 0 auto 15px;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: opacity 0.2s;
+}
+
+.app-block-qr-code:hover {
+  opacity: 0.9;
+}
+
+.app-block-qr-code img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.app-stores {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.store-btn {
+  background-color: #1a1a1a;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background 0.2s;
+  display: flex;
+  padding: 2px;
+}
+
+.store-btn img {
+  height: 26px;
+  width: auto;
+}
+
+.store-btn:hover {
+  background-color: #333;
+}
+
+.newsletter-title {
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
+
+.newsletter-form {
+  display: flex;
+  gap: 0;
+  height: 38px;
+}
+
+.newsletter-input {
+  flex-grow: 1;
+  padding: 0 12px;
+  border: none;
+  border-radius: 4px 0 0 4px;
+  outline: none;
+  font-size: 13px;
+}
+
+.newsletter-btn {
+  background-color: #a4402a; 
+  color: white;
+  border: none;
+  padding: 0 15px;
+  font-weight: bold;
+  font-size: 12px;
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.newsletter-btn:hover {
+  background-color: #8c3522;
+}
+
+/* --- КОЛОНКИ ССЫЛОК --- */
+.footer-heading {
+  font-size: 11px;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 20px;
+  font-weight: normal;
+}
+
+.footer-links {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-links a {
+  color: #ccc;
+  font-size: 13px;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.footer-links a:hover {
+  color: white;
+  text-decoration: underline;
+}
+
+/* --- КОЛОНКА КОНТАКТОВ --- */
+.info-center-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #6e559e; 
+  color: white;
+  padding: 10px 15px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.info-center-btn:hover {
+  background-color: #5b4585;
+}
+
+.info-icon-img {
+  width: 22px;
+  height: 22px;
+}
+
+.info-desc {
+  font-size: 11px;
+  color: #888;
+  line-height: 1.4;
+  margin-bottom: 25px;
+}
+
+.contact-item {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.contact-label {
+  font-size: 12px;
+  color: #888;
+}
+
+.contact-email {
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+}
+
+.contact-email:hover {
+  text-decoration: underline;
+}
+
+.contact-write-us {
+  color: #f26522;
+  font-size: 11px;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-top: 5px;
+  text-decoration: none;
+}
+
+.chat-bots {
+  display: flex;
+  gap: 12px;
+}
+
+.chat-bots img {
+  width: 78px;
+  height: 24px;
+  transition: opacity 0.2s;
+}
+
+.chat-bots a:hover img {
+  opacity: 0.8;
+}
+
+.social-links {
+  display: flex;
+  gap: 10px;
+}
+
+.social-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.2s, transform 0.2s;
+}
+.social-icon:hover {
+  opacity: 0.85;
+  transform: translateY(-2px); 
+}
+
+.fb { background-color: #1877f2; }
+.yt { background-color: #ff0000; font-size: 10px;}
+.ig { background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); }
+
+.barrier-free-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: white;
+  font-size: 13px;
+  margin-top: 15px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.2s;
+}
+
+.barrier-free-link:hover {
+  color: var(--brand-orange);
+}
+
+/* --- НИЖНЯЯ ПАНЕЛЬ ТЕГОВ --- */
+.footer-bottom-tags {
+  background-color: #1b1830;
+  padding: 15px 25px;
+  border-radius: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px 25px;
+  margin-bottom: 30px;
+}
+
+.footer-bottom-tags a {
+  color: #aaa;
+  font-size: 13px;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.footer-bottom-tags a:hover {
+  color: white;
+}
+
+/* ===== САМЫЙ НИЖНИЙ БЛОК (Sub-footer) ===== */
+.footer-sub {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #222;
+  padding-top: 25px;
+  margin-top: 20px;
+}
+
+.footer-logo-block {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.footer-logo-orange {
+  height: 32px;
+  width: auto;
+}
+
+.footer-copyright {
+  font-size: 11px;
+  color: #666;
+}
+
+.footer-payments-block {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.payments-label {
+  font-size: 12px;
+  color: #888;
+}
+
+.payment-icons {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.payment-icons img {
+  height: 20px;
+  width: auto;
+}
+
+.footer-euronics-block {
+  display: flex;
+  align-items: center;
+}
+
+.euronics-logo {
+  height: 35px;
+  width: auto;
+  opacity: 0.7;
+  transition: opacity 0.2s;
+}
+
+.euronics-logo:hover {
+  opacity: 1;
+}
